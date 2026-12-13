@@ -1,0 +1,6 @@
+{
+  "name": "Agrimela Italia — Conserve Artigianali",
+  "description": "Artisanal Italian fruit preserves, marmalades, and savory condiments crafted in small batches, presented in an interactive 3D studio showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
